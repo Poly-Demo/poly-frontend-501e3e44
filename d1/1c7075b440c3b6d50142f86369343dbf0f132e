@@ -1,0 +1,23 @@
+Dockerfile
+  s_f644e1d80ab531::t_f5b8da9a92b724 1-24
+nginx.conf
+  s_f644e1d80ab531::t_672418b1b83ac5 1-23
+.dockerignore
+  s_f644e1d80ab531::t_37e7d0cf2dae2c 1-11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.8",
+  "base_commit_sha": "d11c7075b440c3b6d50142f86369343dbf0f132e",
+  "prompts": {},
+  "sessions": {
+    "s_f644e1d80ab531": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "20d86a6a-0489-4baf-9222-5e7fafedd768",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "Justin McLellan <jmclellan@beast.>"
+    }
+  }
+}
